@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # CrewAI Researcher-Writer-Reviewer Workflow
 
 **Name:** Punith
@@ -167,3 +168,6 @@ Open **http://localhost:8501** in your browser.
 ## Author
 
 Punith (1CR24IS134)
+=======
+
+>>>>>>> a8b7437779a5f26c4398eb3a3afc1ad7245302df
