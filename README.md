@@ -1,9 +1,8 @@
-<<<<<<< HEAD
 # CrewAI Researcher-Writer-Reviewer Workflow
 
 **Name:** Punith
 **USN:** 1CR24IS134
-**Course / Level:1 CO4, L4
+**Course / Level: CO4, L4
 
 A Python application that uses **CrewAI** to run a sequential three-agent workflow (Researcher, Writer, Reviewer) powered by a **local Ollama model**, with a **Streamlit** interface.
 
@@ -168,6 +167,3 @@ Open **http://localhost:8501** in your browser.
 ## Author
 
 Punith (1CR24IS134)
-=======
-
->>>>>>> a8b7437779a5f26c4398eb3a3afc1ad7245302df
